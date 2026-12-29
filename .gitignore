@@ -1,0 +1,16 @@
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.htm
+*.build_log.htm
+*.uvguix.*
+*.uvoptx
+*.bak
+*~
+.DS_Store
+Thumbs.db
